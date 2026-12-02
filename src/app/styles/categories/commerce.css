@@ -31,3 +31,11 @@
 .category-comercio .service-row {
   min-height: 65px;
 }
+
+/* Comercio — escaparate modular de productos */
+.style-commerce { --exp-paper:#f5f1e8; --exp-ink:#252a25; --exp-accent:#d18b4a; }
+.style-commerce .corporate-hero { grid-template-columns:.8fr 1.2fr; }
+.style-commerce .corporate-hero-image { height:560px; }
+.style-commerce .corporate-hero-copy h1 { font-size:clamp(60px,7vw,98px); font-weight:800; }
+.style-commerce .corporate-promise { background:#e9dfcf; }
+.style-commerce .corporate-services .services-cards .experience-service { min-height:210px; border-radius:0; border-bottom:4px solid #d18b4a; }
