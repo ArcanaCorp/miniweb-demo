@@ -17,3 +17,22 @@
 .category-imprenta .micro-gallery-grid img {
   filter:grayscale(1) contrast(1.08)
 }
+
+
+/* Imprenta — lenguaje gráfico de alto contraste */
+.style-print { --exp-paper:#f3f0e8; --exp-ink:#202020; --exp-accent:#e33b32; }
+.style-print .portfolio-hero { grid-template-columns:1fr 1fr; min-height:670px; }
+.style-print .portfolio-hero-copy h1 { text-transform:uppercase; font-weight:900; letter-spacing:-.09em; }
+.style-print .portfolio-hero-image { height:500px; border:12px solid #e33b32; }
+.style-print .portfolio-hero-image img { filter:grayscale(1) contrast(1.2); }
+.style-print .portfolio-hero-image>span { background:#e33b32; color:white; }
+.style-print .portfolio-grid-section { background:#e33b32; color:white; }
+.style-print .portfolio-services { background:#f3f0e8; color:#202020; }
+
+/* Variante brutalista para marcas gráficas */
+.style-brutalist { --exp-paper:#e7e3d9; --exp-ink:#151515; --exp-accent:#d9ed68; }
+.style-brutalist .portfolio-hero { grid-template-columns:1.2fr .8fr; min-height:760px; padding-top:55px; padding-bottom:55px; }
+.style-brutalist .portfolio-hero-copy h1 { font-size:clamp(72px,10vw,145px); text-transform:uppercase; line-height:.82; font-weight:900; }
+.style-brutalist .portfolio-hero-image { height:590px; border:4px solid #151515; }
+.style-brutalist .portfolio-grid-section { background:#d9ed68; color:#151515; }
+.style-brutalist .portfolio-services { background:#151515; }
