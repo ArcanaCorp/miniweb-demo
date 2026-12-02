@@ -1,0 +1,5 @@
+/* Estilos independientes de la categoría: creative */
+
+.theme-creative{--micro-paper:#e8f0e9;--micro-ink:#17261e;--micro-panel:#d8e4db;--micro-line:#c4d3c8;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
+
+.category-estudio-creativo .micro-services-main{grid-template-columns:.8fr 1.2fr}.category-estudio-creativo .service-row{min-height:88px}.category-estudio-creativo .micro-gallery-grid figure:nth-child(2){margin-top:80px}
