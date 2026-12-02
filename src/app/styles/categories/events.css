@@ -26,3 +26,9 @@
 .style-luxury .celebration-hero-overlay p { margin:0 auto; }
 .style-luxury .celebration-hero::after { background:linear-gradient(0deg,rgba(20,15,14,.62),rgba(20,15,14,.12)); }
 .style-luxury .celebration-stamp { right:8vw; top:55px; bottom:auto; }
+
+
+@media (max-width:760px) {
+  .style-luxury .celebration-hero { min-height:650px; }
+  .style-luxury .celebration-hero-overlay { width:86%; padding:0 7vw; }
+}
