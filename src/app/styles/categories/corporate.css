@@ -1,0 +1,5 @@
+/* Estilos independientes de la categoría: corporate */
+
+.theme-corporate{--micro-paper:#e9edf3;--micro-ink:#1b2a42;--micro-panel:#dce3ec;--micro-line:#c6d0dc;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
+
+.category-empresa .micro-hero{background:linear-gradient(115deg,#e9edf3 0%,#e9edf3 60%,#dce3ec 60%)}.category-empresa .micro-contact{background:#dce3ec}
