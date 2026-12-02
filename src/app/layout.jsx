@@ -1,15 +1,12 @@
-import { Montserrat } from 'next/font/google'
+import "./globals.css";
 
-const montserrat = Montserrat({
-    variable: '--font-family',
-    weight: ["200", "400", "600", "800"],
-    subsets: ['latin'],
-})
+export const metadata = {
+  title: { default: "Lintro Business Demo — Miniwebs empresariales", template: "%s | Lintro Demo" },
+  description: "Explora propuestas de páginas web diseñadas para negocios y empresas del centro del Perú.",
+  metadataBase: new URL("https://lintro-demo.vercel.app"),
+  openGraph: { title: "Lintro Business Demo", description: "Una presencia digital a la altura de tu empresa.", type: "website", locale: "es_PE" }
+};
 
-export default function RootLayout ({ children }) {
-    return (
-        <html lang='es' className={`${montserrat.className}`}>
-            <body>{children}</body>
-        </html>
-    )
+export default function RootLayout({ children }) {
+  return <html lang="es"><body>{children}</body></html>;
 }
