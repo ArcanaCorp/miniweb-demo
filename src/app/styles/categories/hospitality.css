@@ -17,3 +17,14 @@
 .category-hoteleria .micro-contact {
   background:#dfe4d8
 }
+
+
+/* Hotel Tunanmarca — hospitalidad */
+.style-hotel { --exp-paper:#edf0e8; --exp-ink:#33402e; --exp-accent:#9aa987; }
+.style-hotel .hospitality-hero { grid-template-columns:1.2fr .8fr; }
+.style-hotel .hospitality-hero-image { min-height:650px; padding:35px 0 35px 35px; }
+.style-hotel .hospitality-hero-image img { border-radius:3px; }
+.style-hotel .hospitality-hero-copy { padding-left:5vw; }
+.style-hotel .hospitality-intro { background:#dce3d5; }
+.style-hotel .hospitality-services { background:#f5f5ef; }
+.style-hotel .services-cards .experience-service { background:white; border-color:#d8dfd1; }
