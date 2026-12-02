@@ -794,238 +794,83 @@ img  {
   font-size:8px;
   line-height:1.6;
 }
-.theme-editorial .micro-hero  {
-}
-.theme-editorial .micro-hero-image  {
-}
-.theme-editorial .micro-hero h1  {
-}
-.theme-bento .micro-hero  {
-  grid-template-columns:1fr 1.2fr;
-}
-.theme-bento .micro-hero h1  {
-  font-size:clamp(55px,7vw,98px);
-  font-weight:800;
-}
-.theme-bento .micro-hero-image  {
-  height:520px;
-}
-.theme-bento .micro-hero-image:after  {
-  content:"Z / 01";
-  position:absolute;
-  top:18px;
-  left:18px;
-  color:white;
-  font-size:11px;
-  font-weight:800;
-}
-.theme-luxury .micro-nav  {
-  padding-left:10vw;
-}
-.theme-luxury .micro-brand  {
-  font-family:var(--serif);
-  font-size:21px;
-}
-.theme-luxury .micro-hero  {
-  display:flex;
-  flex-direction:column-reverse;
-  gap:0;
-}
-.theme-luxury .micro-hero-image  {
-  width:100%;
-}
-.theme-luxury .micro-hero-copy  {
-  text-align:center;
-  margin-top:-90px;
-  background:var(--micro-paper);
-  padding:35px 65px 0;
-}
-.theme-luxury .micro-hero h1  {
-}
-.theme-luxury .micro-hero-copy>p  {
-}
-.theme-luxury .micro-scroll  {
-}
-.theme-wedding .micro-hero  {
-}
-.theme-wedding .micro-hero-image  {
-  height:550px;
-  border-radius:48% 48% 0 0;
-}
-.theme-wedding .micro-hero h1  {
-  font-style:italic;
-}
-.theme-wedding .micro-eyebrow  {
-}
-.theme-dark .micro-hero  {
-  min-height:730px;
-}
-.theme-dark .micro-hero h1  {
-  font-size:clamp(58px,7vw,100px);
-}
-.theme-dark .micro-hero-image  {
-}
-.theme-dark .micro-hero-image img  {
-}
-.theme-dark .micro-hero-image:after  {
-  content:"JVC / VISUAL STORIES";
-  position:absolute;
-  bottom:25px;
-  right:20px;
-  color:white;
-  font-size:9px;
-}
-.theme-dark .micro-nav-cta  {
-  background:#e9e9e2!important;
-}
-.theme-creative .micro-hero  {
-}
-.theme-creative .micro-hero h1  {
-  font-size:clamp(65px,8vw,108px);
-  font-weight:800;
-}
-.theme-creative .micro-hero-image  {
-  height:430px;
-}
-.theme-creative .micro-hero-image img  {
-}
-.theme-print .micro-hero  {
-  grid-template-columns:1fr .8fr;
-}
-.theme-print .micro-hero h1  {
-  font-size:clamp(70px,9vw,125px);
-  font-weight:800;
-  letter-spacing:-.11em;
-}
-.theme-print .micro-hero-image  {
-  height:420px;
-}
-.theme-print .micro-eyebrow>span  {
-  height:5px;
-  width:5px;
-}
-.theme-food .micro-hero  {
-}
-.theme-food .micro-hero-image  {
-  height:510px;
-}
-.theme-food .micro-hero h1  {
-}
-.theme-food .micro-nav-cta  {
-  background:#a33e25!important;
-}
-.theme-hotel .micro-hero  {
-}
-.theme-hotel .micro-hero-image  {
-}
-.theme-hotel .micro-hero h1  {
-}
-.theme-hotel .micro-hero-image img  {
-}
-.theme-health .micro-hero  {
-}
-.theme-health .micro-hero h1  {
-  font-size:clamp(52px,6vw,80px);
-  font-weight:600;
-}
-.theme-health .micro-hero-image  {
-  height:490px;
-}
-.theme-health .micro-hero-image img  {
-}
-.theme-health .micro-nav-cta  {
-  background:#1e6470!important;
-}
-.theme-commerce .micro-hero  {
-}
-.theme-commerce .micro-hero h1  {
-  font-size:clamp(60px,7.3vw,100px);
-  font-weight:800;
-}
-.theme-commerce .micro-hero-image  {
-}
-.theme-commerce .micro-hero-image img  {
-}
-.theme-swiss .micro-hero  {
-}
-.theme-swiss .micro-hero h1  {
-  font-size:clamp(65px,8vw,110px);
-  font-weight:800;
-}
-.theme-swiss .micro-hero-image  {
-}
-.theme-swiss .micro-hero-copy  {
-  border-left:5px solid #b96543;
-}
-.theme-engineering .micro-hero  {
-}
-.theme-engineering .micro-hero h1  {
-  font-size:clamp(57px,6.8vw,92px);
-  font-weight:800;
-}
-.theme-engineering .micro-hero-image  {
-}
-.theme-engineering .micro-eyebrow>span  {
-  background:#e47a36;
-  height:4px;
-}
-.theme-brutalist .micro-hero  {
-  grid-template-columns:1.1fr .9fr;
-}
-.theme-brutalist .micro-hero h1  {
-  font-size:clamp(70px,9vw,124px);
-  font-weight:800;
-  letter-spacing:-.12em;
-}
-.theme-brutalist .micro-hero-image  {
-  height:530px;
-}
-.theme-brutalist .micro-nav-cta  {
-  background:#e5ee55!important;
-}
-.theme-brutalist .micro-eyebrow>span  {
-  height:5px;
-  width:5px;
-}
-.theme-construction .micro-hero  {
-}
-.theme-construction .micro-hero h1  {
-  font-size:clamp(57px,6.5vw,91px);
-  font-weight:800;
-}
-.theme-construction .micro-hero-image  {
-}
-.theme-construction .micro-eyebrow>span  {
-  height:5px;
-  width:5px;
-}
-.theme-contemporary .micro-hero  {
-}
-.theme-contemporary .micro-hero h1  {
-  font-size:clamp(58px,7vw,96px);
-  font-weight:700;
-}
-.theme-contemporary .micro-hero-image  {
-}
-.theme-corporate .micro-hero  {
-}
-.theme-corporate .micro-hero h1  {
-  font-size:clamp(58px,6.5vw,90px);
-  font-weight:600;
-}
-.theme-corporate .micro-hero-image  {
-}
-.theme-corporate .micro-hero-image img  {
-}
-.theme-personal .micro-hero  {
-}
-.theme-personal .micro-hero-image  {
-  height:490px;
-  width:80%;
-  justify-self:center;
-}
-.theme-personal .micro-hero h1  {
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .not-found  {
   min-height:100vh;
   background:#f4f3ef;
@@ -1234,16 +1079,10 @@ img  {
     min-height:0;
     border-radius:0;
   }
-  .theme-luxury .micro-hero  {
-  }
-  .theme-luxury .micro-hero-image  {
-  }
-  .theme-luxury .micro-hero-copy  {
-    margin:0;
-    padding:0;
-  }
-  .theme-luxury .micro-hero h1  {
-  }
+
+
+
+
   .micro-hero-side  {
   }
   .micro-intro  {
@@ -1295,9 +1134,7 @@ img  {
   }
   .verification-note  {
   }
-  .theme-swiss .micro-hero-copy  {
-    border-left:3px solid #b96543;
-  }
+
 }
 @media(prefers-reduced-motion:reduce)  {
   *,*::before,*::after  {
@@ -1328,108 +1165,57 @@ img  {
 }
 .verification-note  {
 }
-.theme-bento .micro-services  {
-}
-.theme-bento .micro-gallery  {
-}
-.theme-bento .micro-intro  {
-}
-.theme-luxury .micro-gallery  {
-}
-.theme-luxury .micro-intro  {
-}
-.theme-luxury .micro-services  {
-}
-.theme-wedding .micro-intro  {
-}
-.theme-wedding .micro-gallery  {
-}
-.theme-wedding .micro-services  {
-}
-.theme-dark .micro-gallery  {
-}
-.theme-dark .micro-services  {
-}
-.theme-dark .micro-intro  {
-}
-.theme-creative .micro-services  {
-}
-.theme-creative .micro-intro  {
-}
-.theme-creative .micro-gallery  {
-}
-.theme-print .micro-intro  {
-}
-.theme-print .micro-gallery  {
-}
-.theme-print .micro-services  {
-}
-.theme-food .micro-gallery  {
-}
-.theme-food .micro-services  {
-}
-.theme-food .micro-intro  {
-}
-.theme-hotel .micro-intro  {
-}
-.theme-hotel .micro-gallery  {
-}
-.theme-hotel .micro-services  {
-}
-.theme-health .micro-services  {
-}
-.theme-health .micro-intro  {
-}
-.theme-health .micro-gallery  {
-}
-.theme-commerce .micro-gallery  {
-}
-.theme-commerce .micro-intro  {
-}
-.theme-commerce .micro-services  {
-}
-.theme-swiss .micro-intro  {
-}
-.theme-swiss .micro-services  {
-}
-.theme-swiss .micro-gallery  {
-}
-.theme-engineering .micro-services  {
-}
-.theme-engineering .micro-gallery  {
-}
-.theme-engineering .micro-intro  {
-}
-.theme-brutalist .micro-gallery  {
-}
-.theme-brutalist .micro-intro  {
-}
-.theme-brutalist .micro-services  {
-}
-.theme-construction .micro-services  {
-}
-.theme-construction .micro-intro  {
-}
-.theme-construction .micro-gallery  {
-}
-.theme-contemporary .micro-gallery  {
-}
-.theme-contemporary .micro-services  {
-}
-.theme-contemporary .micro-intro  {
-}
-.theme-corporate .micro-intro  {
-}
-.theme-corporate .micro-gallery  {
-}
-.theme-corporate .micro-services  {
-}
-.theme-personal .micro-intro  {
-}
-.theme-personal .micro-services  {
-}
-.theme-personal .micro-gallery  {
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @media(max-width:700px)  {
   .microsite  {
     display:flex;
