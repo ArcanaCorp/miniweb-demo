@@ -67,3 +67,14 @@
 .style-swiss .editorial-hero-media { height:460px; filter:grayscale(.7); }
 .style-swiss .editorial-story { background:#f0f1ed; border-bottom:1px solid #aeb6b6; }
 .style-swiss .editorial-work { grid-template-columns:.45fr 1.55fr; }
+
+
+@media (max-width:760px) {
+  .style-editorial .editorial-hero-media { height:340px; margin:0; }
+  .style-bento .editorial-hero { grid-template-columns:1fr; }
+  .style-bento .editorial-hero-media { height:360px; margin:0; }
+  .style-bento .editorial-story { margin:0; padding:70px 8vw; }
+  .style-swiss .editorial-hero { grid-template-columns:1fr; }
+  .style-swiss .editorial-hero-media { height:340px; }
+  .style-swiss .editorial-work { grid-template-columns:1fr; }
+}
