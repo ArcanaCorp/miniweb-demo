@@ -26,3 +26,11 @@
 .category-marca-personal .micro-services-main {
   grid-template-columns: 1fr 1fr;
 }
+
+/* Marca personal — retrato y biografía editorial */
+.style-personal { --exp-paper:#f0eae3; --exp-ink:#29221f; --exp-accent:#a16d5c; }
+.style-personal .personal-hero { grid-template-columns:.9fr 1.1fr; }
+.style-personal .personal-portrait { height:580px; border-radius:48% 48% 2px 2px; box-shadow:20px 20px 0 #e2d5ca; }
+.style-personal .personal-hero-copy h1 { font-family:Georgia,serif; font-weight:400; }
+.style-personal .personal-statement { background:#29221f; color:#f0eae3; }
+.style-personal .personal-statement .layout-kicker { color:#c9a89a; }
