@@ -37,3 +37,120 @@
 }
 .category-arquitectura .micro-intro-content  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-editorial .micro-hero {
+
+}
+
+.theme-editorial .micro-hero-image {
+
+}
+
+.theme-editorial .micro-hero h1 {
+
+}
+
+.theme-bento .micro-hero {
+  grid-template-columns:1fr 1.2fr;
+}
+
+.theme-bento .micro-hero h1 {
+  font-size:clamp(55px,7vw,98px);
+  font-weight:800;
+}
+
+.theme-bento .micro-hero-image {
+  height:520px;
+}
+
+.theme-bento .micro-hero-image:after {
+  content:"Z / 01";
+  position:absolute;
+  top:18px;
+  left:18px;
+  color:white;
+  font-size:11px;
+  font-weight:800;
+}
+
+.theme-swiss .micro-hero {
+
+}
+
+.theme-swiss .micro-hero h1 {
+  font-size:clamp(65px,8vw,110px);
+  font-weight:800;
+}
+
+.theme-swiss .micro-hero-image {
+
+}
+
+.theme-swiss .micro-hero-copy {
+  border-left:5px solid #b96543;
+}
+
+.theme-brutalist .micro-hero {
+  grid-template-columns:1.1fr .9fr;
+}
+
+.theme-brutalist .micro-hero h1 {
+  font-size:clamp(70px,9vw,124px);
+  font-weight:800;
+  letter-spacing:-.12em;
+}
+
+.theme-brutalist .micro-hero-image {
+  height:530px;
+}
+
+.theme-brutalist .micro-nav-cta {
+  background:#e5ee55!important;
+}
+
+.theme-brutalist .micro-eyebrow>span {
+  height:5px;
+  width:5px;
+}
+
+.theme-swiss .micro-hero-copy {
+  border-left:3px solid #b96543;
+}
+
+.theme-bento .micro-services {
+
+}
+
+.theme-bento .micro-gallery {
+
+}
+
+.theme-bento .micro-intro {
+
+}
+
+.theme-swiss .micro-intro {
+
+}
+
+.theme-swiss .micro-services {
+
+}
+
+.theme-swiss .micro-gallery {
+
+}
+
+.theme-brutalist .micro-gallery {
+
+}
+
+.theme-brutalist .micro-intro {
+
+}
+
+.theme-brutalist .micro-services {
+
+}
