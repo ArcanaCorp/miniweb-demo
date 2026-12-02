@@ -28,3 +28,11 @@
 .style-dark .portfolio-grid-section { background:#181a18; }
 .style-dark .gallery-portfolio .experience-gallery-grid { grid-template-columns:1.5fr .7fr .8fr; }
 .style-dark .gallery-portfolio .experience-gallery-grid img { height:420px; }
+
+
+@media (max-width:760px) {
+  .style-dark .portfolio-hero { grid-template-columns:1fr; min-height:0; }
+  .style-dark .portfolio-hero-image { height:360px; }
+  .style-dark .gallery-portfolio .experience-gallery-grid { grid-template-columns:1fr 1fr; }
+  .style-dark .gallery-portfolio .experience-gallery-grid img { height:190px; }
+}
