@@ -1,44 +1,16 @@
 /* Estilos independientes de la categoría: wedding */
-.theme-wedding  {
+.theme-wedding {
   --micro-paper:#f6f0ed;
   --micro-ink:#594b49;
   --micro-panel:#eee2df;
   --micro-line:#e2d2ce;
   --micro-display:var(--serif);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.category-bodas-eventos .micro-gallery-grid figure:nth-child(2)  {
+.category-bodas-eventos .micro-gallery-grid figure:nth-child(2) {
+  margin-top:70px
 }
-.category-bodas-eventos .micro-contact  {
-}
-
-
-/* Reglas de composición propias de esta categoría */
-.theme-wedding .micro-hero {
-
-}
-
-.theme-wedding .micro-hero-image {
-  height:550px;
-  border-radius:48% 48% 0 0;
-}
-
-.theme-wedding .micro-hero h1 {
-  font-style:italic;
-}
-
-.theme-wedding .micro-eyebrow {
-
-}
-
-.theme-wedding .micro-intro {
-
-}
-
-.theme-wedding .micro-gallery {
-
-}
-
-.theme-wedding .micro-services {
-
+.category-bodas-eventos .micro-contact {
+  background:#f0e4e1
 }
