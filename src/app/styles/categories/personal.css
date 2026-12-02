@@ -34,3 +34,9 @@
 .style-personal .personal-hero-copy h1 { font-family:Georgia,serif; font-weight:400; }
 .style-personal .personal-statement { background:#29221f; color:#f0eae3; }
 .style-personal .personal-statement .layout-kicker { color:#c9a89a; }
+
+
+@media (max-width:760px) {
+  .style-personal .personal-hero { grid-template-columns:1fr; }
+  .style-personal .personal-portrait { height:400px; max-width:360px; }
+}
