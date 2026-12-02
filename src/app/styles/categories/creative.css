@@ -13,3 +13,34 @@
 }
 .category-estudio-creativo .micro-gallery-grid figure:nth-child(2)  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-creative .micro-hero {
+
+}
+
+.theme-creative .micro-hero h1 {
+  font-size:clamp(65px,8vw,108px);
+  font-weight:800;
+}
+
+.theme-creative .micro-hero-image {
+  height:430px;
+}
+
+.theme-creative .micro-hero-image img {
+
+}
+
+.theme-creative .micro-services {
+
+}
+
+.theme-creative .micro-intro {
+
+}
+
+.theme-creative .micro-gallery {
+
+}
