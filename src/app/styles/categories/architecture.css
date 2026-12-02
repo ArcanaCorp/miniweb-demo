@@ -1,11 +1,46 @@
 /* Estilos independientes de la categoría: architecture */
-
-.theme-editorial{--micro-paper:#f5f3ee;--micro-ink:#24241f;--micro-panel:#e9e6de;--micro-line:#d5d1c7;--micro-display:var(--serif);background:var(--micro-paper);color:var(--micro-ink)}
-
-.theme-bento{--micro-paper:#e9e9e4;--micro-ink:#20221e;--micro-panel:#d8d9d1;--micro-line:#c6c8bf;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
-
-.theme-swiss{--micro-paper:#f5f4ef;--micro-ink:#22221e;--micro-panel:#e8e6de;--micro-line:#d1cfc6;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
-
-.theme-brutalist{--micro-paper:#171817;--micro-ink:#f3f1e9;--micro-panel:#292b28;--micro-line:#454741;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
-
-.category-arquitectura .micro-services{background:#e8e5dc}.category-arquitectura .micro-gallery-grid figure:first-child{margin-top:0}.category-arquitectura .micro-intro-content{max-width:780px}
+.theme-editorial {
+  --micro-paper:#f5f3ee;
+  --micro-ink:#24241f;
+  --micro-panel:#e9e6de;
+  --micro-line:#d5d1c7;
+  --micro-display:var(--serif);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.theme-bento {
+  --micro-paper:#e9e9e4;
+  --micro-ink:#20221e;
+  --micro-panel:#d8d9d1;
+  --micro-line:#c6c8bf;
+  --micro-display:var(--sans);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.theme-swiss {
+  --micro-paper:#f5f4ef;
+  --micro-ink:#22221e;
+  --micro-panel:#e8e6de;
+  --micro-line:#d1cfc6;
+  --micro-display:var(--sans);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.theme-brutalist {
+  --micro-paper:#171817;
+  --micro-ink:#f3f1e9;
+  --micro-panel:#292b28;
+  --micro-line:#454741;
+  --micro-display:var(--sans);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.category-arquitectura .micro-services {
+  background:#e8e5dc
+}
+.category-arquitectura .micro-gallery-grid figure:first-child {
+  margin-top:0
+}
+.category-arquitectura .micro-intro-content {
+  max-width:780px
+}
