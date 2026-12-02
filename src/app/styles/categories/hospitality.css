@@ -1,5 +1,19 @@
 /* Estilos independientes de la categoría: hospitality */
-
-.theme-hotel{--micro-paper:#f0eee6;--micro-ink:#29352b;--micro-panel:#e2e3d7;--micro-line:#cfd2c3;--micro-display:var(--serif);background:var(--micro-paper);color:var(--micro-ink)}
-
-.category-hoteleria .micro-hero-image{box-shadow:0 24px 55px rgba(45,53,39,.13)}.category-hoteleria .micro-gallery-grid figure:nth-child(2){margin-top:65px}.category-hoteleria .micro-contact{background:#dfe4d8}
+.theme-hotel {
+  --micro-paper:#f0eee6;
+  --micro-ink:#29352b;
+  --micro-panel:#e2e3d7;
+  --micro-line:#cfd2c3;
+  --micro-display:var(--serif);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.category-hoteleria .micro-hero-image {
+  box-shadow:0 24px 55px rgba(45,53,39,.13)
+}
+.category-hoteleria .micro-gallery-grid figure:nth-child(2) {
+  margin-top:65px
+}
+.category-hoteleria .micro-contact {
+  background:#dfe4d8
+}
