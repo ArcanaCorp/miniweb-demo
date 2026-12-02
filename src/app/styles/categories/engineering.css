@@ -1,25 +1,52 @@
-/* Estilos independientes de la categoría: engineering */
+/* Identidad visual para arquitectura técnica e ingeniería */
 .theme-engineering {
-  --micro-paper:#edf1f3;
-  --micro-ink:#1d3145;
-  --micro-panel:#dfe6e9;
-  --micro-line:#c8d2d8;
-  --micro-display:var(--sans);
-  background:var(--micro-paper);
-  color:var(--micro-ink)
+  --micro-paper: #edf1f3;
+  --micro-ink: #1d3145;
+  --micro-panel: #dfe6e9;
+  --micro-line: #c8d2d8;
+  --micro-display: var(--sans);
+  background: var(--micro-paper);
+  color: var(--micro-ink);
+}
+.theme-engineering .micro-hero {
+  grid-template-columns: 1fr 1fr;
+}
+.theme-engineering .micro-hero h1 {
+  font-size: clamp(57px, 6.8vw, 92px);
+  font-weight: 800;
+  letter-spacing: -.08em;
+}
+.theme-engineering .micro-hero-image {
+  height: 500px;
+}
+.theme-engineering .micro-eyebrow > span {
+  background: #e47a36;
+  height: 4px;
+  width: 4px;
 }
 .theme-contemporary {
-  --micro-paper:#f1f2ef;
-  --micro-ink:#1e3037;
-  --micro-panel:#e1e7e5;
-  --micro-line:#cbd5d2;
-  --micro-display:var(--sans);
-  background:var(--micro-paper);
-  color:var(--micro-ink)
+  --micro-paper: #f1f2ef;
+  --micro-ink: #1e3037;
+  --micro-panel: #e1e7e5;
+  --micro-line: #cbd5d2;
+  --micro-display: var(--sans);
+  background: var(--micro-paper);
+  color: var(--micro-ink);
+}
+.theme-contemporary .micro-hero {
+  grid-template-columns: 1fr 1fr;
+}
+.theme-contemporary .micro-hero h1 {
+  font-size: clamp(58px, 7vw, 96px);
+  font-weight: 700;
+  letter-spacing: -.09em;
+}
+.theme-contemporary .micro-hero-image {
+  height: 510px;
 }
 .category-arquitectura-ingenieria .micro-services {
-  background:#dfe6e9
+  background: #dfe6e9;
 }
 .category-arquitectura-ingenieria .micro-gallery-grid img {
-  filter:saturate(.55) contrast(1.08)
+  filter: saturate(.55) contrast(1.08);
 }
