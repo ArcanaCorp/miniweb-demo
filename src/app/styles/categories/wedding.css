@@ -14,3 +14,12 @@
 .category-bodas-eventos .micro-contact {
   background:#f0e4e1
 }
+
+
+/* Karito Ray — bodas y celebraciones */
+.style-wedding { --exp-paper:#f4ece9; --exp-ink:#4a3438; --exp-accent:#c79c9d; }
+.style-wedding .celebration-hero { min-height:720px; place-items:end start; }
+.style-wedding .celebration-hero-overlay { width:min(650px,80%); padding-bottom:95px; }
+.style-wedding .celebration-hero h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(58px,7vw,100px); }
+.style-wedding .celebration-stamp { border-radius:0; transform:rotate(7deg); }
+.style-wedding .celebration-details { background:#eadbd7; }
