@@ -1,0 +1,5 @@
+/* Estilos independientes de la categoría: events */
+
+.theme-luxury{--micro-paper:#f2eee7;--micro-ink:#29231e;--micro-panel:#e7dfd3;--micro-line:#d2c7b8;--micro-display:var(--serif);background:var(--micro-paper);color:var(--micro-ink)}
+
+.category-eventos .micro-gallery-grid figure{overflow:hidden}.category-eventos .micro-gallery-grid img{filter:saturate(.78)}.category-eventos .micro-contact{background:#e9dfd2}
