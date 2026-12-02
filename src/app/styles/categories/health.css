@@ -1,5 +1,19 @@
 /* Estilos independientes de la categoría: health */
-
-.theme-health{--micro-paper:#f6f9f8;--micro-ink:#193b46;--micro-panel:#e8f1ef;--micro-line:#d5e2df;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
-
-.category-salud .micro-services{border-left:4px solid #2d8790}.category-salud .service-row{min-height:82px}.category-salud .micro-contact{background:#e5f0ee}
+.theme-health {
+  --micro-paper:#f6f9f8;
+  --micro-ink:#193b46;
+  --micro-panel:#e8f1ef;
+  --micro-line:#d5e2df;
+  --micro-display:var(--sans);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.category-salud .micro-services {
+  border-left:4px solid #2d8790
+}
+.category-salud .service-row {
+  min-height:82px
+}
+.category-salud .micro-contact {
+  background:#e5f0ee
+}
