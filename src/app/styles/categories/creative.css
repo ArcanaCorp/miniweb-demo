@@ -37,3 +37,10 @@
 .style-creative .portfolio-hero-image img { filter:saturate(.7) contrast(1.1); }
 .style-creative .portfolio-grid-section { background:#e7e2d7; }
 .style-creative .portfolio-services { background:#e5a94e; color:#27251f; }
+
+
+@media (max-width:760px) {
+  .style-creative .portfolio-hero { grid-template-columns:1fr; min-height:0; }
+  .style-creative .portfolio-hero-copy h1 { font-size:clamp(58px,13vw,82px); }
+  .style-creative .portfolio-hero-image { height:340px; margin:0; }
+}
