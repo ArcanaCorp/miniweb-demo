@@ -28,3 +28,10 @@
 .category-empresa .micro-contact {
   background: #dce3ec;
 }
+
+/* Empresa — identidad corporativa */
+.style-corporate { --exp-paper:#edf0f4; --exp-ink:#26364d; --exp-accent:#7f9bbd; }
+.style-corporate .corporate-hero { background:linear-gradient(110deg,#edf0f4 0 57%,#dfe6ef 57% 100%); }
+.style-corporate .corporate-hero-image { height:450px; filter:saturate(.65); }
+.style-corporate .corporate-promise { background:#dfe6ef; }
+.style-corporate .corporate-services .experience-service { background:transparent; border:0; border-top:1px solid #bdc9d8; }
