@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lintro Business Demo
 
-## Getting Started
+Plataforma comercial de demostraciones de miniwebs empresariales de ARCANA CORP. Una aplicación Next.js con catálogo y rutas individuales por empresa.
 
-First, run the development server:
+## Stack
+- Next.js 16 App Router
+- React 19 / JavaScript (sin TypeScript)
+- CSS puro
+- Lucide React
 
+## Ejecutar
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Abrir http://localhost:3000. Para producción: `npm run build && npm run start`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Rutas
+- `/`: catálogo con búsqueda y filtro por categoría.
+- `/empresa/[slug]`: propuesta individual.
+- Edgar Olivera se mantiene como ficha personal independiente; slug `/empresa/edgar-olivera`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Agregar una empresa
+Editar `src/data/companies.js` y añadir un objeto a `companies` con slug, name, category, city, region, style, headline, description, eyebrow, image, gallery, services y verification. Las rutas y metadata SEO se generan automáticamente.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Validación y uso responsable
+Todas las páginas individuales llevan el aviso **PROPUESTA CONCEPTUAL NO OFICIAL**. Las imágenes de stock son referencias visuales, nunca deben presentarse como proyectos, instalaciones o trabajos del prospecto. Los datos recopilados, servicios, direcciones y teléfonos deben verificarse y contar con autorización antes de publicar una página como oficial. Los prospectos sin teléfono no muestran botón de WhatsApp. La oferta de S/ 360 y el alojamiento de 12 meses están sujetos a alcance y condiciones comerciales acordadas.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Configuración comercial
+Los enlaces genéricos de contacto de la portada dirigen al sitio de ARCANA CORP mientras se confirma un número comercial oficial. No se ha inventado un contacto corporativo.
