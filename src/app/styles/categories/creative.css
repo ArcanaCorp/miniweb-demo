@@ -1,46 +1,19 @@
 /* Estilos independientes de la categoría: creative */
-.theme-creative  {
+.theme-creative {
   --micro-paper:#e8f0e9;
   --micro-ink:#17261e;
   --micro-panel:#d8e4db;
   --micro-line:#c4d3c8;
   --micro-display:var(--sans);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.category-estudio-creativo .micro-services-main  {
+.category-estudio-creativo .micro-services-main {
+  grid-template-columns:.8fr 1.2fr
 }
-.category-estudio-creativo .service-row  {
+.category-estudio-creativo .service-row {
+  min-height:88px
 }
-.category-estudio-creativo .micro-gallery-grid figure:nth-child(2)  {
-}
-
-
-/* Reglas de composición propias de esta categoría */
-.theme-creative .micro-hero {
-
-}
-
-.theme-creative .micro-hero h1 {
-  font-size:clamp(65px,8vw,108px);
-  font-weight:800;
-}
-
-.theme-creative .micro-hero-image {
-  height:430px;
-}
-
-.theme-creative .micro-hero-image img {
-
-}
-
-.theme-creative .micro-services {
-
-}
-
-.theme-creative .micro-intro {
-
-}
-
-.theme-creative .micro-gallery {
-
+.category-estudio-creativo .micro-gallery-grid figure:nth-child(2) {
+  margin-top:80px
 }
