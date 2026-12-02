@@ -3,13 +3,9 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  CalendarDays,
-  Check,
-  Clock3,
   MapPin,
   MessageCircle,
   MoveUpRight,
-  Phone,
   Sparkles,
 } from "lucide-react";
 
