@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  return <html lang="es"><body>{children}</body></html>;
+  return <html lang="es" data-scroll-behavior="smooth"><body>{children}</body></html>;
 }
