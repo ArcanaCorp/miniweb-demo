@@ -17,3 +17,13 @@
 .category-estudio-creativo .micro-gallery-grid figure:nth-child(2) {
   margin-top:80px
 }
+
+
+/* Kreative Studio — dirección creativa */
+.style-creative { --exp-paper:#f1eee7; --exp-ink:#27251f; --exp-accent:#e5a94e; }
+.style-creative .portfolio-hero { grid-template-columns:1.1fr .9fr; min-height:740px; }
+.style-creative .portfolio-hero-copy h1 { font-size:clamp(68px,9vw,128px); line-height:.86; }
+.style-creative .portfolio-hero-image { height:470px; margin-top:110px; }
+.style-creative .portfolio-hero-image img { filter:saturate(.7) contrast(1.1); }
+.style-creative .portfolio-grid-section { background:#e7e2d7; }
+.style-creative .portfolio-services { background:#e5a94e; color:#27251f; }
