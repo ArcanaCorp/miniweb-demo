@@ -53,3 +53,9 @@
 .style-health .corporate-hero-image { border-radius:0 70px 0 0; overflow:hidden; }
 .style-health .corporate-promise { background:#dceceb; border-left:8px solid #75a9a5; }
 .style-health .corporate-services .experience-service { border-bottom:1px solid #b9d0ce; }
+
+
+@media (max-width:760px) {
+  .style-health .corporate-hero { grid-template-columns:1fr; }
+  .style-health .corporate-hero-image { height:340px; }
+}
