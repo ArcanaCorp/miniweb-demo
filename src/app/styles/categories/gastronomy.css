@@ -18,3 +18,14 @@
   background:#38291f;
   color:#f5eee1
 }
+
+
+/* Totos Pizza — experiencia gastronómica */
+.style-food { --exp-paper:#f2eadc; --exp-ink:#3a2b20; --exp-accent:#c39a60; }
+.style-food .hospitality-hero { grid-template-columns:1fr 1fr; }
+.style-food .hospitality-hero-image { min-height:720px; }
+.style-food .hospitality-hero-image img { filter:saturate(.85) contrast(1.05); }
+.style-food .hospitality-hero-copy h1 { font-family:Georgia,serif; font-size:clamp(54px,6vw,86px); }
+.style-food .hospitality-intro { background:#3a2b20; color:#f5ead8; }
+.style-food .hospitality-intro p { color:#d2c1a8; }
+.style-food .hospitality-services { background:#eee1cb; }
