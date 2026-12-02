@@ -16,7 +16,7 @@ export default async function CompanyPage({ params }) {
   const { slug } = await params;
   const company = getCompany(slug);
   if (!company) notFound();
-  const whatsapp = company.phone ? `https://wa.me/${company.phone.replace(/[^0-9]/g,"")}?text=${encodeURIComponent(`Hola, quisiera recibir información sobre ${company.name}.`)}` : null;
+  const phoneDigits = company.phone?.replace(/[^0-9]/g, "") || "";\n  const whatsapp = phoneDigits.length === 11 && phoneDigits.startsWith("51") ? `https://wa.me/${phoneDigits}?text=${encodeURIComponent(`Hola, quisiera recibir información sobre ${company.name}.`)}` : null;
   const map = company.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address + ", " + company.city + ", Junín, Perú")}` : null;
   return <main className={`microsite theme-${company.style}`}>
     <div className="demo-ribbon"><span/> PROPUESTA CONCEPTUAL NO OFICIAL <Link href="/">Volver al catálogo <ArrowLeft size={13}/></Link></div>
