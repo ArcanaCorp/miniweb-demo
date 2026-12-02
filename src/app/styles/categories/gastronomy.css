@@ -29,3 +29,10 @@
 .style-food .hospitality-intro { background:#3a2b20; color:#f5ead8; }
 .style-food .hospitality-intro p { color:#d2c1a8; }
 .style-food .hospitality-services { background:#eee1cb; }
+
+
+@media (max-width:760px) {
+  .style-food .hospitality-hero { grid-template-columns:1fr; }
+  .style-food .hospitality-hero-image { min-height:330px; height:330px; }
+  .style-food .hospitality-hero-copy { padding:55px 7vw; }
+}
