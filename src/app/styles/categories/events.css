@@ -13,3 +13,72 @@
 }
 .category-eventos .micro-contact  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-luxury .micro-nav {
+  padding-left:10vw;
+}
+
+.theme-luxury .micro-brand {
+  font-family:var(--serif);
+  font-size:21px;
+}
+
+.theme-luxury .micro-hero {
+  display:flex;
+  flex-direction:column-reverse;
+  gap:0;
+}
+
+.theme-luxury .micro-hero-image {
+  width:100%;
+}
+
+.theme-luxury .micro-hero-copy {
+  text-align:center;
+  margin-top:-90px;
+  background:var(--micro-paper);
+  padding:35px 65px 0;
+}
+
+.theme-luxury .micro-hero h1 {
+
+}
+
+.theme-luxury .micro-hero-copy>p {
+
+}
+
+.theme-luxury .micro-scroll {
+
+}
+
+.theme-luxury .micro-hero {
+
+}
+
+.theme-luxury .micro-hero-image {
+
+}
+
+.theme-luxury .micro-hero-copy {
+  margin:0;
+  padding:0;
+}
+
+.theme-luxury .micro-hero h1 {
+
+}
+
+.theme-luxury .micro-gallery {
+
+}
+
+.theme-luxury .micro-intro {
+
+}
+
+.theme-luxury .micro-services {
+
+}
