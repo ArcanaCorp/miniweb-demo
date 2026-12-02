@@ -36,3 +36,11 @@
 .category-salud .micro-contact {
   background: #e5f0ee;
 }
+
+/* Salud — interfaz informativa, limpia y accesible */
+.style-health { --exp-paper:#f2f7f7; --exp-ink:#173a42; --exp-accent:#75a9a5; }
+.style-health .corporate-hero { grid-template-columns:1.1fr .9fr; }
+.style-health .corporate-hero-copy h1 { font-size:clamp(48px,5.5vw,76px); }
+.style-health .corporate-hero-image { border-radius:0 70px 0 0; overflow:hidden; }
+.style-health .corporate-promise { background:#dceceb; border-left:8px solid #75a9a5; }
+.style-health .corporate-services .experience-service { border-bottom:1px solid #b9d0ce; }
