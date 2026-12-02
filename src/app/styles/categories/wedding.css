@@ -23,3 +23,9 @@
 .style-wedding .celebration-hero h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(58px,7vw,100px); }
 .style-wedding .celebration-stamp { border-radius:0; transform:rotate(7deg); }
 .style-wedding .celebration-details { background:#eadbd7; }
+
+
+@media (max-width:760px) {
+  .style-wedding .celebration-hero { min-height:650px; }
+  .style-wedding .celebration-hero-overlay { width:86%; padding:0 7vw 75px; }
+}
