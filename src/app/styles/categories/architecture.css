@@ -44,3 +44,26 @@
 .category-arquitectura .micro-intro-content {
   max-width:780px
 }
+
+
+/* Graham Arquitectos — editorial */
+.style-editorial { --exp-paper:#f5f3ed; --exp-ink:#292a25; --exp-accent:#a7a18e; }
+.style-editorial .editorial-hero-media { height:590px; margin:30px 0 0 20px; }
+.style-editorial .editorial-story { padding-top:150px; padding-bottom:150px; }
+.style-editorial .editorial-work { border-top:1px solid #c9c5b9; }
+
+/* ZETARQ — bento arquitectónico */
+.style-bento { --exp-paper:#e7e8e2; --exp-ink:#202720; --exp-accent:#c4cf8a; }
+.style-bento .editorial-hero { grid-template-columns:1.1fr .9fr; min-height:760px; }
+.style-bento .editorial-hero-media { height:620px; margin:0 0 45px 35px; }
+.style-bento .editorial-hero-media img { border-radius:2px 90px 2px 2px; }
+.style-bento .editorial-story { margin:0 8vw; padding:90px 8vw; background:#d5d9c9; }
+.style-bento .experience-service { padding:30px 22px; margin-bottom:12px; background:#f1f1eb; border:0; }
+
+/* Estudio de arquitectura — retícula suiza */
+.style-swiss { --exp-paper:#f0f1ed; --exp-ink:#202a31; --exp-accent:#b96543; }
+.style-swiss .editorial-hero { grid-template-columns:1fr 1fr; border-bottom:1px solid #aeb6b6; }
+.style-swiss .editorial-hero h1 { font-size:clamp(48px,5.6vw,78px); letter-spacing:-.055em; text-transform:uppercase; }
+.style-swiss .editorial-hero-media { height:460px; filter:grayscale(.7); }
+.style-swiss .editorial-story { background:#f0f1ed; border-bottom:1px solid #aeb6b6; }
+.style-swiss .editorial-work { grid-template-columns:.45fr 1.55fr; }
