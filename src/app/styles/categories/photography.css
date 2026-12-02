@@ -18,3 +18,13 @@
 .category-fotografia .micro-services {
   background:#191b19
 }
+
+
+/* JVC Producciones — portafolio fotográfico */
+.style-dark { --exp-paper:#101110; --exp-ink:#f4f3ef; --exp-accent:#d9ed68; }
+.style-dark .portfolio-hero { grid-template-columns:.7fr 1.3fr; min-height:780px; }
+.style-dark .portfolio-hero-image { height:650px; }
+.style-dark .portfolio-hero-image img { filter:grayscale(1); }
+.style-dark .portfolio-grid-section { background:#181a18; }
+.style-dark .gallery-portfolio .experience-gallery-grid { grid-template-columns:1.5fr .7fr .8fr; }
+.style-dark .gallery-portfolio .experience-gallery-grid img { height:420px; }
