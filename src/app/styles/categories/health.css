@@ -1,50 +1,38 @@
-/* Estilos independientes de la categoría: health */
-.theme-health  {
-  --micro-paper:#f6f9f8;
-  --micro-ink:#193b46;
-  --micro-panel:#e8f1ef;
-  --micro-line:#d5e2df;
-  --micro-display:var(--sans);
-  background:var(--micro-paper);
+/* Identidad visual para salud y servicios clínicos */
+.theme-health {
+  --micro-paper: #f6f9f8;
+  --micro-ink: #193b46;
+  --micro-panel: #e8f1ef;
+  --micro-line: #d5e2df;
+  --micro-display: var(--sans);
+  background: var(--micro-paper);
+  color: var(--micro-ink);
 }
-.category-salud .micro-services  {
-}
-.category-salud .service-row  {
-}
-.category-salud .micro-contact  {
-}
-
-
-/* Reglas de composición propias de esta categoría */
 .theme-health .micro-hero {
-
+  grid-template-columns: 1fr 1fr;
 }
-
 .theme-health .micro-hero h1 {
-  font-size:clamp(52px,6vw,80px);
-  font-weight:600;
+  font-size: clamp(52px, 6vw, 80px);
+  font-weight: 600;
+  letter-spacing: -.06em;
 }
-
 .theme-health .micro-hero-image {
-  height:490px;
+  height: 490px;
+  border-radius: 4px;
 }
-
 .theme-health .micro-hero-image img {
-
+  filter: saturate(.5);
 }
-
 .theme-health .micro-nav-cta {
-  background:#1e6470!important;
+  background: #1e6470 !important;
+  color: white !important;
 }
-
-.theme-health .micro-services {
-
+.category-salud .micro-services {
+  border-left: 4px solid #2d8790;
 }
-
-.theme-health .micro-intro {
-
+.category-salud .service-row {
+  min-height: 82px;
 }
-
-.theme-health .micro-gallery {
-
+.category-salud .micro-contact {
+  background: #e5f0ee;
 }
