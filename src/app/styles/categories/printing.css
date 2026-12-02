@@ -1,0 +1,5 @@
+/* Estilos independientes de la categoría: printing */
+
+.theme-print{--micro-paper:#f8f8f5;--micro-ink:#151515;--micro-panel:#ededeb;--micro-line:#c9c9c5;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
+
+.category-imprenta .micro-services{border-top:8px solid #e33b32}.category-imprenta .service-row{grid-template-columns:48px 1fr 20px}.category-imprenta .micro-gallery-grid img{filter:grayscale(1) contrast(1.08)}
