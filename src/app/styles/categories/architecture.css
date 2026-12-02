@@ -1,156 +1,46 @@
 /* Estilos independientes de la categoría: architecture */
-.theme-editorial  {
+.theme-editorial {
   --micro-paper:#f5f3ee;
   --micro-ink:#24241f;
   --micro-panel:#e9e6de;
   --micro-line:#d5d1c7;
   --micro-display:var(--serif);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.theme-bento  {
+.theme-bento {
   --micro-paper:#e9e9e4;
   --micro-ink:#20221e;
   --micro-panel:#d8d9d1;
   --micro-line:#c6c8bf;
   --micro-display:var(--sans);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.theme-swiss  {
+.theme-swiss {
   --micro-paper:#f5f4ef;
   --micro-ink:#22221e;
   --micro-panel:#e8e6de;
   --micro-line:#d1cfc6;
   --micro-display:var(--sans);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.theme-brutalist  {
+.theme-brutalist {
   --micro-paper:#171817;
   --micro-ink:#f3f1e9;
   --micro-panel:#292b28;
   --micro-line:#454741;
   --micro-display:var(--sans);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.category-arquitectura .micro-services  {
+.category-arquitectura .micro-services {
+  background:#e8e5dc
 }
-.category-arquitectura .micro-gallery-grid figure:first-child  {
+.category-arquitectura .micro-gallery-grid figure:first-child {
+  margin-top:0
 }
-.category-arquitectura .micro-intro-content  {
-}
-
-
-/* Reglas de composición propias de esta categoría */
-.theme-editorial .micro-hero {
-
-}
-
-.theme-editorial .micro-hero-image {
-
-}
-
-.theme-editorial .micro-hero h1 {
-
-}
-
-.theme-bento .micro-hero {
-  grid-template-columns:1fr 1.2fr;
-}
-
-.theme-bento .micro-hero h1 {
-  font-size:clamp(55px,7vw,98px);
-  font-weight:800;
-}
-
-.theme-bento .micro-hero-image {
-  height:520px;
-}
-
-.theme-bento .micro-hero-image:after {
-  content:"Z / 01";
-  position:absolute;
-  top:18px;
-  left:18px;
-  color:white;
-  font-size:11px;
-  font-weight:800;
-}
-
-.theme-swiss .micro-hero {
-
-}
-
-.theme-swiss .micro-hero h1 {
-  font-size:clamp(65px,8vw,110px);
-  font-weight:800;
-}
-
-.theme-swiss .micro-hero-image {
-
-}
-
-.theme-swiss .micro-hero-copy {
-  border-left:5px solid #b96543;
-}
-
-.theme-brutalist .micro-hero {
-  grid-template-columns:1.1fr .9fr;
-}
-
-.theme-brutalist .micro-hero h1 {
-  font-size:clamp(70px,9vw,124px);
-  font-weight:800;
-  letter-spacing:-.12em;
-}
-
-.theme-brutalist .micro-hero-image {
-  height:530px;
-}
-
-.theme-brutalist .micro-nav-cta {
-  background:#e5ee55!important;
-}
-
-.theme-brutalist .micro-eyebrow>span {
-  height:5px;
-  width:5px;
-}
-
-.theme-swiss .micro-hero-copy {
-  border-left:3px solid #b96543;
-}
-
-.theme-bento .micro-services {
-
-}
-
-.theme-bento .micro-gallery {
-
-}
-
-.theme-bento .micro-intro {
-
-}
-
-.theme-swiss .micro-intro {
-
-}
-
-.theme-swiss .micro-services {
-
-}
-
-.theme-swiss .micro-gallery {
-
-}
-
-.theme-brutalist .micro-gallery {
-
-}
-
-.theme-brutalist .micro-intro {
-
-}
-
-.theme-brutalist .micro-services {
-
+.category-arquitectura .micro-intro-content {
+  max-width:780px
 }
