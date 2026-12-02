@@ -33,3 +33,10 @@
 .category-construccion .service-row {
   min-height: 82px;
 }
+
+/* Construcción — geometría robusta y acento de seguridad */
+.style-construction { --exp-paper:#e8edf0; --exp-ink:#1b2d42; --exp-accent:#ef8c34; }
+.style-construction .technical-hero { grid-template-columns:1fr 1fr; }
+.style-construction .technical-hero-image { border:14px solid #d3dce2; box-shadow:18px 18px 0 #ef8c34; }
+.style-construction .technical-hero-copy h1 { text-transform:uppercase; font-weight:800; letter-spacing:-.09em; }
+.style-construction .technical-capabilities { background:#d5dfe5; border-top:8px solid #ef8c34; }
