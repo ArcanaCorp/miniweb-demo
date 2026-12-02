@@ -1,16 +1,30 @@
-/* Estilos independientes de la categoría: corporate */
+/* Identidad visual para empresas y servicios corporativos */
 .theme-corporate {
-  --micro-paper:#e9edf3;
-  --micro-ink:#1b2a42;
-  --micro-panel:#dce3ec;
-  --micro-line:#c6d0dc;
-  --micro-display:var(--sans);
-  background:var(--micro-paper);
-  color:var(--micro-ink)
+  --micro-paper: #e9edf3;
+  --micro-ink: #1b2a42;
+  --micro-panel: #dce3ec;
+  --micro-line: #c6d0dc;
+  --micro-display: var(--sans);
+  background: var(--micro-paper);
+  color: var(--micro-ink);
+}
+.theme-corporate .micro-hero {
+  grid-template-columns: 1fr 1fr;
+}
+.theme-corporate .micro-hero h1 {
+  font-size: clamp(58px, 6.5vw, 90px);
+  font-weight: 600;
+  letter-spacing: -.075em;
+}
+.theme-corporate .micro-hero-image {
+  height: 480px;
+}
+.theme-corporate .micro-hero-image img {
+  filter: saturate(.5);
 }
 .category-empresa .micro-hero {
-  background:linear-gradient(115deg,#e9edf3 0%,#e9edf3 60%,#dce3ec 60%)
+  background: linear-gradient(115deg, #e9edf3 0%, #e9edf3 60%, #dce3ec 60%);
 }
 .category-empresa .micro-contact {
-  background:#dce3ec
+  background: #dce3ec;
 }
