@@ -1,0 +1,5 @@
+/* Estilos independientes de la categoría: personal */
+
+.theme-personal{--micro-paper:#f1eee8;--micro-ink:#20211f;--micro-panel:#e5e0d7;--micro-line:#d2ccc1;--micro-display:var(--serif);background:var(--micro-paper);color:var(--micro-ink)}
+
+.category-marca-personal .micro-hero{min-height:720px}.category-marca-personal .micro-services-main{grid-template-columns:1fr 1fr}
