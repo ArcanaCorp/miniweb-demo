@@ -11,3 +11,34 @@
 }
 .category-bodas-eventos .micro-contact  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-wedding .micro-hero {
+
+}
+
+.theme-wedding .micro-hero-image {
+  height:550px;
+  border-radius:48% 48% 0 0;
+}
+
+.theme-wedding .micro-hero h1 {
+  font-style:italic;
+}
+
+.theme-wedding .micro-eyebrow {
+
+}
+
+.theme-wedding .micro-intro {
+
+}
+
+.theme-wedding .micro-gallery {
+
+}
+
+.theme-wedding .micro-services {
+
+}
