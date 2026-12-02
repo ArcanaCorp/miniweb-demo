@@ -39,3 +39,9 @@
 .style-commerce .corporate-hero-copy h1 { font-size:clamp(60px,7vw,98px); font-weight:800; }
 .style-commerce .corporate-promise { background:#e9dfcf; }
 .style-commerce .corporate-services .services-cards .experience-service { min-height:210px; border-radius:0; border-bottom:4px solid #d18b4a; }
+
+
+@media (max-width:760px) {
+  .style-commerce .corporate-hero { grid-template-columns:1fr; }
+  .style-commerce .corporate-hero-image { height:340px; }
+}
