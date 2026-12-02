@@ -29,7 +29,7 @@ export default async function CompanyPage({ params }) {
 
   if (!company) notFound();
 
-  const phoneDigits = company.phone?.replace(/\\D/g, "") || "";
+  const phoneDigits = company.phone?.replace(/\D/g, "") || "";
   const isPeruvianMobile =
     phoneDigits.length === 11 && phoneDigits.startsWith("51");
 
