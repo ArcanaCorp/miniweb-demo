@@ -35,3 +35,9 @@
 .style-corporate .corporate-hero-image { height:450px; filter:saturate(.65); }
 .style-corporate .corporate-promise { background:#dfe6ef; }
 .style-corporate .corporate-services .experience-service { background:transparent; border:0; border-top:1px solid #bdc9d8; }
+
+
+@media (max-width:760px) {
+  .style-corporate .corporate-hero { grid-template-columns:1fr; }
+  .style-corporate .corporate-hero-image { height:340px; }
+}
