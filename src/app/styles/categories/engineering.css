@@ -63,3 +63,10 @@
 .style-contemporary .technical-hero { grid-template-columns:1fr 1fr; padding-left:12vw; padding-right:12vw; }
 .style-contemporary .technical-hero-image { height:470px; border:0; filter:saturate(.45); }
 .style-contemporary .technical-capabilities { grid-template-columns:1fr 1fr; background:#e2e8e4; }
+
+
+@media (max-width:760px) {
+  .style-engineering .technical-hero,.style-contemporary .technical-hero { grid-template-columns:1fr; padding-left:7vw; padding-right:7vw; }
+  .style-engineering .technical-hero-image,.style-contemporary .technical-hero-image { height:350px; }
+  .style-contemporary .technical-capabilities { grid-template-columns:1fr; }
+}
