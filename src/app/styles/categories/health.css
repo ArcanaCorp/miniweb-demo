@@ -13,3 +13,38 @@
 }
 .category-salud .micro-contact  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-health .micro-hero {
+
+}
+
+.theme-health .micro-hero h1 {
+  font-size:clamp(52px,6vw,80px);
+  font-weight:600;
+}
+
+.theme-health .micro-hero-image {
+  height:490px;
+}
+
+.theme-health .micro-hero-image img {
+
+}
+
+.theme-health .micro-nav-cta {
+  background:#1e6470!important;
+}
+
+.theme-health .micro-services {
+
+}
+
+.theme-health .micro-intro {
+
+}
+
+.theme-health .micro-gallery {
+
+}
