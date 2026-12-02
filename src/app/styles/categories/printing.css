@@ -13,3 +13,36 @@
 }
 .category-imprenta .micro-gallery-grid img  {
 }
+
+
+/* Reglas de composición propias de esta categoría */
+.theme-print .micro-hero {
+  grid-template-columns:1fr .8fr;
+}
+
+.theme-print .micro-hero h1 {
+  font-size:clamp(70px,9vw,125px);
+  font-weight:800;
+  letter-spacing:-.11em;
+}
+
+.theme-print .micro-hero-image {
+  height:420px;
+}
+
+.theme-print .micro-eyebrow>span {
+  height:5px;
+  width:5px;
+}
+
+.theme-print .micro-intro {
+
+}
+
+.theme-print .micro-gallery {
+
+}
+
+.theme-print .micro-services {
+
+}
