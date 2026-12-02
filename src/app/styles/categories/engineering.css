@@ -50,3 +50,16 @@
 .category-arquitectura-ingenieria .micro-gallery-grid img {
   filter: saturate(.55) contrast(1.08);
 }
+
+/* Ingeniería — retícula técnica y geometría */
+.style-engineering { --exp-paper:#eaf0f3; --exp-ink:#1d3448; --exp-accent:#e7833e; }
+.style-engineering .technical-hero { grid-template-columns:.8fr 1.2fr; background-image:linear-gradient(rgba(29,52,72,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(29,52,72,.035) 1px,transparent 1px); background-size:32px 32px; }
+.style-engineering .technical-hero-image { height:570px; border:1px solid #aebdc7; padding:12px; }
+.style-engineering .technical-capabilities { background:#1d3448; color:white; }
+.style-engineering .technical-capabilities .layout-kicker,.style-engineering .technical-capabilities p { color:#b9c9d3; }
+
+/* Arquitectura contemporánea — minimalismo y baja saturación */
+.style-contemporary { --exp-paper:#f1f2ef; --exp-ink:#1e3037; --exp-accent:#8a9b91; }
+.style-contemporary .technical-hero { grid-template-columns:1fr 1fr; padding-left:12vw; padding-right:12vw; }
+.style-contemporary .technical-hero-image { height:470px; border:0; filter:saturate(.45); }
+.style-contemporary .technical-capabilities { grid-template-columns:1fr 1fr; background:#e2e8e4; }
