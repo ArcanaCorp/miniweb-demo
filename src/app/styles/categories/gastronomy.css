@@ -1,46 +1,20 @@
 /* Estilos independientes de la categoría: gastronomy */
-.theme-food  {
+.theme-food {
   --micro-paper:#f5eee1;
   --micro-ink:#38291f;
   --micro-panel:#eadcc6;
   --micro-line:#d7c5a9;
   --micro-display:var(--serif);
   background:var(--micro-paper);
+  color:var(--micro-ink)
 }
-.category-gastronomia .micro-hero-image  {
+.category-gastronomia .micro-hero-image {
+  box-shadow:18px 18px 0 #d9c5a8
 }
-.category-gastronomia .micro-services  {
+.category-gastronomia .micro-services {
+  background:#eadcc6
 }
-.category-gastronomia .micro-contact  {
+.category-gastronomia .micro-contact {
   background:#38291f;
-}
-
-
-/* Reglas de composición propias de esta categoría */
-.theme-food .micro-hero {
-
-}
-
-.theme-food .micro-hero-image {
-  height:510px;
-}
-
-.theme-food .micro-hero h1 {
-
-}
-
-.theme-food .micro-nav-cta {
-  background:#a33e25!important;
-}
-
-.theme-food .micro-gallery {
-
-}
-
-.theme-food .micro-services {
-
-}
-
-.theme-food .micro-intro {
-
+  color:#f5eee1
 }
