@@ -1,19 +1,35 @@
-/* Estilos independientes de la categoría: construction */
+/* Identidad visual para construcción */
 .theme-construction {
-  --micro-paper:#e9edf0;
-  --micro-ink:#1b2d42;
-  --micro-panel:#dce3e8;
-  --micro-line:#c4cfd8;
-  --micro-display:var(--sans);
-  background:var(--micro-paper);
-  color:var(--micro-ink)
+  --micro-paper: #e9edf0;
+  --micro-ink: #1b2d42;
+  --micro-panel: #dce3e8;
+  --micro-line: #c4cfd8;
+  --micro-display: var(--sans);
+  background: var(--micro-paper);
+  color: var(--micro-ink);
+}
+.theme-construction .micro-hero {
+  grid-template-columns: .9fr 1.1fr;
+}
+.theme-construction .micro-hero h1 {
+  font-size: clamp(57px, 6.5vw, 91px);
+  font-weight: 800;
+  letter-spacing: -.08em;
+}
+.theme-construction .micro-hero-image {
+  height: 500px;
+}
+.theme-construction .micro-eyebrow > span {
+  height: 5px;
+  width: 5px;
+  background: #ef8c34;
 }
 .category-construccion .micro-hero-image {
-  border:8px solid #d1d9df
+  border: 8px solid #d1d9df;
 }
 .category-construccion .micro-services {
-  border-top:5px solid #ef8c34
+  border-top: 5px solid #ef8c34;
 }
 .category-construccion .service-row {
-  min-height:82px
+  min-height: 82px;
 }
