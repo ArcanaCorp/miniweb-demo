@@ -1,5 +1,19 @@
 /* Estilos independientes de la categoría: construction */
-
-.theme-construction{--micro-paper:#e9edf0;--micro-ink:#1b2d42;--micro-panel:#dce3e8;--micro-line:#c4cfd8;--micro-display:var(--sans);background:var(--micro-paper);color:var(--micro-ink)}
-
-.category-construccion .micro-hero-image{border:8px solid #d1d9df}.category-construccion .micro-services{border-top:5px solid #ef8c34}.category-construccion .service-row{min-height:82px}
+.theme-construction {
+  --micro-paper:#e9edf0;
+  --micro-ink:#1b2d42;
+  --micro-panel:#dce3e8;
+  --micro-line:#c4cfd8;
+  --micro-display:var(--sans);
+  background:var(--micro-paper);
+  color:var(--micro-ink)
+}
+.category-construccion .micro-hero-image {
+  border:8px solid #d1d9df
+}
+.category-construccion .micro-services {
+  border-top:5px solid #ef8c34
+}
+.category-construccion .service-row {
+  min-height:82px
+}
