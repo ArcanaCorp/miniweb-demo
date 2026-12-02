@@ -40,3 +40,9 @@
 .style-construction .technical-hero-image { border:14px solid #d3dce2; box-shadow:18px 18px 0 #ef8c34; }
 .style-construction .technical-hero-copy h1 { text-transform:uppercase; font-weight:800; letter-spacing:-.09em; }
 .style-construction .technical-capabilities { background:#d5dfe5; border-top:8px solid #ef8c34; }
+
+
+@media (max-width:760px) {
+  .style-construction .technical-hero { grid-template-columns:1fr; }
+  .style-construction .technical-hero-image { height:340px; box-shadow:9px 9px 0 #ef8c34; border-width:7px; }
+}
