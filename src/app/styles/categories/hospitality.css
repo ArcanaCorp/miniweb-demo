@@ -39,3 +39,10 @@
 .style-hotel .hospitality-intro { background:#dce3d5; }
 .style-hotel .hospitality-services { background:#f5f5ef; }
 .style-hotel .services-cards .experience-service { background:white; border-color:#d8dfd1; }
+
+
+@media (max-width:760px) {
+  .style-hotel .hospitality-hero { grid-template-columns:1fr; }
+  .style-hotel .hospitality-hero-image { min-height:330px; height:330px; padding:0; }
+  .style-hotel .hospitality-hero-copy { padding:55px 7vw; }
+}
